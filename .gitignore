@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# env files
+.env*
+.env.local
+
+# next.js
+.next/
+out/
+build/
+
+# misc
+.DS_Store
+*.pem
+
+# IDEs
+.idea/
+.vscode/
+
+# extensions
+*.crx
+*.pem
